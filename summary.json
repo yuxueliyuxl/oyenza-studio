@@ -1,6 +1,6 @@
 {
   "repo": "yuxueliyuxl/oyenza-studio",
-  "checked_at": "2026-12-24T03:42:35Z",
+  "checked_at": "2026-12-25T03:23:07Z",
   "since": "2026-10-29",
   "downloads": 7,
   "github_count": 7,
@@ -274,6 +274,10 @@
     },
     {
       "date": "2026-12-24",
+      "downloads": 0
+    },
+    {
+      "date": "2026-12-25",
       "downloads": 0
     }
   ]
